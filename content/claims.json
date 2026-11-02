@@ -1,0 +1,96 @@
+[
+  {
+    "id": "DATA-ZIP-001",
+    "claim": "web/js/zip_coords.js holds ZIP-area center coordinates for 72 Clark County ZIP codes, taken from the U.S. Census Bureau 2020 Gazetteer ZCTA internal points, selected by the 2020 ZCTA-to-county relationship file (Clark County, NV, GEOID 32003). 89026 was removed after the check in DATA-ZIP-003.",
+    "source_url": "https://www2.census.gov/geo/docs/maps-data/data/gazetteer/2020_Gazetteer/2020_Gaz_zcta_national.zip",
+    "source_url_2": "https://www2.census.gov/geo/docs/maps-data/data/rel2020/zcta520/tab20_zcta520_county20_natl.txt",
+    "date_checked": "2026-11-02",
+    "reviewer": "Not yet reviewed",
+    "status": "Confirm",
+    "note": "Internal data for distance sorting. Not shown on the page as a fact."
+  },
+  {
+    "id": "DATA-ZIP-002",
+    "claim": "Five standard residential Clark County ZIPs (89033, 89034, 89087, 89158, 89199) have coordinates from the Coordinates field of their zip-codes.com detail pages, because the Census file has no point for them.",
+    "source_url": "https://zip-codes.com/county/nv-clark.asp",
+    "source_url_2": "https://zip-codes.com/zip-code/89033/zip-code-89033.asp",
+    "date_checked": "2026-11-02",
+    "reviewer": "Not yet reviewed",
+    "status": "Confirm",
+    "note": "Third-party source, not a government list. Per-ZIP pages: /zip-code/{ZIP}/zip-code-{ZIP}.asp."
+  },
+  {
+    "id": "DATA-ZIP-003",
+    "claim": "The zip-codes.com Clark County list (117 ZIPs, updated Nov 1, 2026: 72 standard, 36 PO Box, 9 unique) matches the Census-based set for 75 of 76 ZIPs. 89026 is not on the list and its detail page returns 404, so it was removed. The Census set does not include 89033, 89087, or 89199, which are standard ZIPs on the list.",
+    "source_url": "https://zip-codes.com/county/nv-clark.asp",
+    "date_checked": "2026-11-02",
+    "reviewer": "Not yet reviewed",
+    "status": "Confirm",
+    "note": "No official USPS bulk list was found in search. The PO Box and Unique ZIPs on the list have placeholder coordinates (36.1753, -115.1364 on 25 pages) and are not in the table. They match exact ZIP only."
+  },
+  {
+    "id": "DATA-RANGE-001",
+    "claim": "Nevada ZIP codes fall between 88901 and 89883. Checked against the 2020 Census ZCTA-to-county file: 181 of the 182 ZCTAs assigned to Nevada counties fall in this range. The exception is 84034, a Utah ZIP that the file assigns to a Nevada county because it overlaps the border.",
+    "source_url": "https://www2.census.gov/geo/docs/maps-data/data/rel2020/zcta520/tab20_zcta520_county20_natl.txt",
+    "date_checked": "2026-11-02",
+    "reviewer": "Not yet reviewed",
+    "status": "Confirm",
+    "note": "Used only by checkZipPrefix in web/js/lookup.js to check digits as they are typed. 84034 is rejected as a Utah ZIP, which is correct for a Nevada page. The range is not shown on the page."
+  },
+  {
+    "id": "HOTLINE-RAINN-001",
+    "claim": "RAINN National Sexual Assault Hotline: call 800-656-4673. Text HOPE to 64673. Online chat through the RAINN hotline link.",
+    "source_url": "https://www.rainn.org/",
+    "source_url_2": "https://hotlines.rainn.org/?messaging_service_key=d6cfe807-61dd-48b5-aa15-7a9e1cb94bc6",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (user confirmed the number, text line, and chat link; both links load)",
+    "status": "Verified",
+    "note": "Shown in the hotline banner and in every lookup message. Number format on the source is 800.656.4673; the page uses 800-656-4673."
+  },
+  {
+    "id": "HOTLINE-988-001",
+    "claim": "988 Suicide and Crisis Lifeline: call or text 988.",
+    "source_url": "https://988lifeline.org/",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (user confirmed; the link opens the phone app with 988 filled in)",
+    "status": "Verified",
+    "note": "Shown in the hotline banner as a tel:988 link."
+  },
+  {
+    "id": "EMERGENCY-911-001",
+    "claim": "In danger right now, call 911.",
+    "source_url": "",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (owner confirmed: 911 is the universal emergency number)",
+    "status": "Verified",
+    "note": "Shown in the hotline banner and in the danger message. Wording is call, not text. Web search found no official USA.gov page and sources disagree on texting 911, so add an official source before launch."
+  },
+  {
+    "id": "VOC-5DAY-001",
+    "claim": "SUPERSEDED. The 5-day police-report rule for Victims of Crime compensation is not in NRS 217.100 (text rev. 4/15/2026). Do not use.",
+    "source_url": "https://nevada.public.law/statutes/nrs_217.100",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (reviewed the rev. 4/15/2026 text)",
+    "status": "Do not use",
+    "note": "This rule was in the May 2025 mirror (24-month limit). AB 329 (2025, effective Oct 1, 2025) replaced it. Kept for the history only."
+  },
+  {
+    "id": "VOC-LAW-001",
+    "claim": "Victims of Crime compensation (NRS 217.100, official text rev. 4/15/2026): application within 60 months after the injury, or for a minor within 60 months after age 21. The Director or a designee may waive this for good cause. A police report is one kind of evidence the program may accept (subsection 5), not a requirement. NRS 217.220 no longer bars compensation for a victim who fails to cooperate with law enforcement.",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-217.html#NRS217Sec100",
+    "source_url_2": "https://archive.leg.state.nv.us/Session/83rd2025/Bills/AB/AB329_EN.pdf",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (compared the official NRS 217 text rev. 4/15/2026 with the enrolled AB 329 text)",
+    "status": "Verified",
+    "note": "AB 329 (2025), enrolled text, Sections 1 (NRS 217.100) and 2 (NRS 217.220). The enrolled text matches the official chapter. The chapter number and effective date (Chapter 124, Oct 1, 2025) come from the NELIS bill page, https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Bill/12421/Overview . Secondary, third-party source that lists the same chapter and date: LegiScan, https://legiscan.com/NV/bill/AB329/2025 . Clark County DA page: https://www.clarkcountynv.gov/government/departments/district_attorney/divisions/victim_witness_assistance/victim-compensation"
+  },
+  {
+    "id": "VOC-EXAM-001",
+    "claim": "A forensic medical examination for sexual assault is paid from the Victims of Crime fund and must not be charged directly to the victim. A police report is not a prerequisite for the exam (NRS 217.300).",
+    "source_url": "https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Bill/12421/Overview",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (reviewed the rev. 4/15/2026 text); not checked against the official NRS site",
+    "status": "Confirm",
+    "note": "Also: initial medical care for physical injuries from sexual assault, if provided within 72 hours, is county-paid and not charged to the victim (NRS 217.300(1), (3)). Counseling and treatment approved by the county (NRS 217.310) do require a police report or a forensic exam, so do not say counseling needs no report."
+  }
+]

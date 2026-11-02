@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>First Hours Checklist</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/quickexit.js" defer></script>
+  <script src="js/lookup.js" defer></script>
+  <script src="js/zip_coords.js" defer></script>
+  <script src="data/resources.js" defer></script>
+  <script src="js/lookup-ui.js" defer></script>
+</head>
+<body>
+
+  <header class="top-bar">
+    <button type="button" id="quick-exit" class="quick-exit">Quick exit</button>
+    <p class="quick-exit-note">Press Esc or select Quick exit to leave this page now. This does not clear your browser history.</p>
+  </header>
+
+  <aside class="hotline-banner" role="region" aria-label="Hotlines">
+    <p><strong>If you are in danger right now, call 911.</strong></p>
+    <p>RAINN: <a href="tel:800-656-4673">800-656-4673</a> · <a href="sms:64673?body=HOPE">text HOPE to 64673</a> · <a href="https://hotlines.rainn.org/?messaging_service_key=d6cfe807-61dd-48b5-aa15-7a9e1cb94bc6" rel="noopener noreferrer">chat online</a></p>
+    <p>988 Suicide &amp; Crisis Lifeline: call or text <a href="tel:988">988</a></p>
+  </aside>
+
+  <main>
+    <h1>First Hours Checklist</h1>
+
+    <section class="notice" aria-labelledby="read-first">
+      <h2 id="read-first">Read this first</h2>
+      <p>This page gives information, not legal or medical advice. Every choice is yours, and you can skip any part.</p>
+    </section>
+
+    <section class="lookup" aria-labelledby="find-help">
+      <h2 id="find-help">Find help near you</h2>
+      <p>Type your ZIP code to see nearby listings.</p>
+      <label for="zip-input">ZIP code</label>
+      <input id="zip-input" type="text" inputmode="numeric" autocomplete="postal-code" maxlength="5" aria-describedby="zip-message">
+      <p id="zip-message" class="lookup-message" aria-live="polite"></p>
+      <label for="language-filter">Language</label>
+      <select id="language-filter"></select>
+      <label for="service-filter">Service</label>
+      <select id="service-filter"></select>
+      <p id="lookup-status" class="lookup-message" aria-live="polite"></p>
+      <ol id="lookup-results" class="lookup-results"></ol>
+      <p>If you are not sure which option to call, call RAINN at <a href="tel:800-656-4673">800-656-4673</a>.</p>
+    </section>
+
+    <p class="next-step">The checklist steps will be added here.</p>
+  </main>
+
+  <footer>
+    <p>You don't have to decide anything alone. To talk with a trained advocate now, call RAINN at 800-656-4673.</p>
+  </footer>
+
+</body>
+</html>

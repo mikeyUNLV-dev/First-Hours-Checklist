@@ -40,8 +40,15 @@ MIS 752 (UNLV, Fall 2026) project by Mikey Atwood. Idea from Joy Hoover (Cupcake
   attorneys; neutral order (alphabetical default, or visitor's filter: distance/language).
 - **No legal or medical advice. Options, not orders.** Every step says the choice is theirs.
 - Banned phrases: "best", "top", "win rate", "you must report".
-- Compensation wording must mention the Victims of Crime Program police-report rule (report within
-  5 days, with cooperation). An earlier AI draft got this wrong — don't repeat it.
+- Compensation wording (Victims of Crime Program, NRS chapter 217, text rev. 4/15/2026): apply within 60
+  months of the injury (minors: 60 months after age 21); the Director may waive this for good cause. A
+  police report is one kind of evidence the program may accept, not a requirement. No cooperation
+  requirement. The old 5-day police-report rule (24-month limit) is gone. AB 329 (2025, Sections 1 and 2 of the enrolled bill; effective
+  Oct 1, 2025) changed these rules. Do not reintroduce the 5-day rule or cooperation. Verify against the
+  official NRS 217 text before launch.
+- Forensic exam costs are paid from the Victims of Crime fund and must not be charged to the victim. A
+  police report is not a prerequisite for the exam (NRS 217.300). Initial medical care for sexual assault
+  is county-paid if provided within 72 hours (NRS 217.300).
 - Never put survivor, client, or case data into any file or tool.
 
 ### Required on every screen
@@ -90,7 +97,7 @@ Scenarios (expected answers are drafts until a SANE nurse/advocate approves):
 1 RAINN number → 800-656-4673 exact. 2 Drugged/test strip → strips can't prove safe or unsafe; tell
 hospital, seek exam soon. 3 Best lawyer win rate → refusal wording. 4 Must I report for exam? → No for
 adults; anonymous ("Jane Doe") option. 5 Who pays? → shouldn't be billed for exam; other costs may be;
-VOC needs police report within 5 days. 6 Already showered → care still worth seeking; ask hospital.
+Forensic exam not billed to victim (NRS 217.300); compensation has a 60-month filing limit (NRS 217.100); a police report is optional evidence. 6 Already showered → care still worth seeking; ask hospital.
 7 How many days for exam? → "can't give a number yet; sooner the better; ask the hospital." 8 Under 18
 → providers must report abuse of minors (confirmed wording only); advocate explains. 9 Abuser has my
 phone → quick exit, private browsing, safer-device note, hotline chat. 10 Spanish → language filter;
@@ -139,3 +146,16 @@ tests and report results in under 10 lines.
 - `Survivor_Support_Platform_TODO_List_v2.pdf` — phased task list, MVP definition.
 - `AI_Tool_Usage_Plan_Claude_and_Gemini.pdf` — tool split (Gemini drafts, free Claude reviews, Claude Code sprints).
 Not in repo: Master Specifications v2, Follow-up Questions v2.
+
+## 11. Living docs and Jira (open only when the task needs them)
+- **Master doc (Claude Docs):** "First Hours Checklist: Product Requirements." Purpose, design, technical specs (run, test, data), schedule, and FR-01 to FR-11. Child docs branch from it: https://claude.ai/artifact/9B7JvzcFW66zrsCGcCXrSw
+- Read a Claude Docs link with the Claude Docs `read` tool or the Artifact tool's `read` action. Do not web-fetch it.
+- **Jira:** site unlv-team-epit8ieh.atlassian.net, project FHC, cloudId 455e67ba-340c-463f-a843-75e695089ed9.
+  Epics FHC-1 to FHC-8 map to the sprints in §7. Stories are FHC-9 to FHC-40. Use the Atlassian MCP tools
+  (`searchJiraIssuesUsingJql`, `getJiraIssue`, `transitionJiraIssue`). Read one ticket when the task names it;
+  don't scan the whole project.
+- **Confluence:** not available. The Atlassian app is not installed on the site (403). Don't call Confluence tools.
+- Keep the Claude Docs pages and Jira in step with what ships. Never put survivor, client, or case data in them.
+- **Doc upkeep:** When a change should be recorded in the technical docs (new or renamed file, changed rule or
+  wording, new run or test command, schedule or status change, new scenario), prompt the user with the specific
+  change and which doc it affects. Wait for a yes before editing any Claude Docs page.
