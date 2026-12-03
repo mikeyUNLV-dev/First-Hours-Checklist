@@ -170,3 +170,148 @@ footer {
 a {
   color: var(--accent);
 }
+
+/* Phone layout: 16px side gutter, no horizontal scroll, large touch targets. */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body,
+main,
+footer,
+.top-bar,
+.hotline-banner {
+  overflow-wrap: break-word;
+}
+
+main,
+.top-bar,
+.hotline-banner,
+footer {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.lookup input,
+.lookup select {
+  max-width: 100%;
+}
+
+.lookup input#zip-input {
+  min-height: 2.75rem;
+}
+
+.lookup select {
+  min-height: 2.75rem;
+}
+
+.lookup-results li {
+  overflow-wrap: anywhere;
+}
+
+.steps {
+  margin-top: 1rem;
+  border: 1px solid #c9c4b8;
+  border-left: 6px solid #7a5a1f;
+  border-radius: 6px;
+  padding: 0.75rem 1rem;
+  background: #fbf5ea;
+}
+
+.steps h2 {
+  font-size: 1.15rem;
+  margin: 0 0 0.25rem;
+}
+
+.steps > p {
+  margin: 0.5rem 0;
+}
+
+.steps-progress {
+  font-weight: 700;
+  color: var(--muted);
+  margin: 0.5rem 0;
+}
+
+.steps-screen h3 {
+  font-size: 1.1rem;
+  margin: 0.5rem 0;
+}
+
+.steps-screen p {
+  margin: 0.5rem 0;
+}
+
+.steps-sources {
+  padding-left: 1.25rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.steps-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1rem;
+}
+
+.pending-claim {
+  color: #c00000;
+  font-weight: 600;
+}
+
+.pending-note {
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.steps-nav button {
+  width: 100%;
+  flex: 0 0 auto;
+  min-height: 2.75rem;
+  padding: 0.5rem 1rem;
+  font: inherit;
+  font-weight: 700;
+  border: 2px solid var(--accent);
+  border-radius: 6px;
+  background: #ffffff;
+  color: var(--accent);
+  cursor: pointer;
+}
+
+.steps-nav button:disabled {
+  opacity: 0.45;
+  cursor: default;
+}
+
+.steps-nav button:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (max-width: 30rem) {
+  body {
+    font-size: 1rem;
+  }
+
+  h1 {
+    font-size: 1.5rem;
+  }
+
+  .quick-exit {
+    width: 100%;
+    min-height: 2.75rem;
+  }
+
+  .quick-exit-note {
+    font-size: 0.85rem;
+  }
+
+}

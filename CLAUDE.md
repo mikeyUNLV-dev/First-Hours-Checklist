@@ -36,6 +36,10 @@ MIS 752 (UNLV, Fall 2026) project by Mikey Atwood. Idea from Joy Hoover (Cupcake
 - **Every factual sentence maps to a claim ID** in `content/claims.json`. Only `Verified` claims
   and verified resource entries go on the page. AI output is a draft, never verification.
   Never invent phone numbers, hours, orgs, time windows, or legal rules.
+  **Review mode (user decision, 2026-12-02):** step and minors-path sentences whose claims are
+  `Confirm` also show, in red text, marked `pending: true` in `web/data/steps.js`. `Do not use` claims
+  never show, and resource entries stay verified-only. Remove review mode (back to Verified-only)
+  before expert sign-off and public launch.
 - **Never rank lawyers.** "List, then highlight, never rank." Free/low-cost help first, then private
   attorneys; neutral order (alphabetical default, or visitor's filter: distance/language).
 - **No legal or medical advice. Options, not orders.** Every step says the choice is theirs.

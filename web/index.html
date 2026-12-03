@@ -12,6 +12,8 @@
   <script src="js/zip_coords.js" defer></script>
   <script src="data/resources.js" defer></script>
   <script src="js/lookup-ui.js" defer></script>
+  <script src="data/steps.js" defer></script>
+  <script src="js/steps.js" defer></script>
 </head>
 <body>
 
@@ -31,7 +33,18 @@
 
     <section class="notice" aria-labelledby="read-first">
       <h2 id="read-first">Read this first</h2>
-      <p>This page gives information, not legal or medical advice. Every choice is yours, and you can skip any part.</p>
+      <p>This page is informational only, and not legal or medical advice. Every choice is yours, and you can skip any part.</p>
+    </section>
+
+    <section class="steps" id="steps" aria-label="Steps">
+      <p id="steps-progress" class="steps-progress" aria-live="polite"></p>
+      <div id="steps-screen" class="steps-screen"></div>
+      <p id="steps-fallback">If the steps do not show, call RAINN at <a href="tel:800-656-4673">800-656-4673</a>.</p>
+      <noscript><p>Turn on JavaScript to see the steps one at a time. You can also call RAINN at <a href="tel:800-656-4673">800-656-4673</a>.</p></noscript>
+      <div id="steps-nav" class="steps-nav" hidden>
+        <button type="button" id="steps-next">Next step</button>
+        <button type="button" id="steps-prev">Back</button>
+      </div>
     </section>
 
     <section class="lookup" aria-labelledby="find-help">
@@ -49,7 +62,6 @@
       <p>If you are not sure which option to call, call RAINN at <a href="tel:800-656-4673">800-656-4673</a>.</p>
     </section>
 
-    <p class="next-step">The checklist steps will be added here.</p>
   </main>
 
   <footer>

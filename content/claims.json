@@ -39,11 +39,11 @@
   },
   {
     "id": "HOTLINE-RAINN-001",
-    "claim": "RAINN National Sexual Assault Hotline: call 800-656-4673. Text HOPE to 64673. Online chat through the RAINN hotline link.",
+    "claim": "RAINN (Rape, Abuse & Incest National Network) National Sexual Assault Hotline: call 800-656-4673. Text HOPE to 64673. Online chat through the RAINN hotline link.",
     "source_url": "https://www.rainn.org/",
     "source_url_2": "https://hotlines.rainn.org/?messaging_service_key=d6cfe807-61dd-48b5-aa15-7a9e1cb94bc6",
-    "date_checked": "2026-11-02",
-    "reviewer": "Mikey Atwood (user confirmed the number, text line, and chat link; both links load)",
+    "date_checked": "2026-12-02",
+    "reviewer": "Mikey Atwood (user confirmed the number, text line, chat link, and RAINN name expansion on 2026-12-02; both links load)",
     "status": "Verified",
     "note": "Shown in the hotline banner and in every lookup message. Number format on the source is 800.656.4673; the page uses 800-656-4673."
   },
@@ -59,11 +59,11 @@
   {
     "id": "EMERGENCY-911-001",
     "claim": "In danger right now, call 911.",
-    "source_url": "",
+    "source_url": "https://www.911.gov/",
     "date_checked": "2026-11-02",
-    "reviewer": "Mikey Atwood (owner confirmed: 911 is the universal emergency number)",
+    "reviewer": "Mikey Atwood (verified on 911.gov: \"If you're experiencing an emergency, call 911 immediately\")",
     "status": "Verified",
-    "note": "Shown in the hotline banner and in the danger message. Wording is call, not text. Web search found no official USA.gov page and sources disagree on texting 911, so add an official source before launch."
+    "note": "Shown in the hotline banner and in the danger message. Wording is call, not text. Use the 911.gov wording as the source quote."
   },
   {
     "id": "VOC-5DAY-001",
@@ -82,7 +82,7 @@
     "date_checked": "2026-11-02",
     "reviewer": "Mikey Atwood (compared the official NRS 217 text rev. 4/15/2026 with the enrolled AB 329 text)",
     "status": "Verified",
-    "note": "AB 329 (2025), enrolled text, Sections 1 (NRS 217.100) and 2 (NRS 217.220). The enrolled text matches the official chapter. The chapter number and effective date (Chapter 124, Oct 1, 2025) come from the NELIS bill page, https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Bill/12421/Overview . Secondary, third-party source that lists the same chapter and date: LegiScan, https://legiscan.com/NV/bill/AB329/2025 . Clark County DA page: https://www.clarkcountynv.gov/government/departments/district_attorney/divisions/victim_witness_assistance/victim-compensation"
+    "note": "AB 329 (2025), enrolled text, Sections 1 (NRS 217.100) and 2 (NRS 217.220). The enrolled text matches the official chapter. Chapter 124 and approval by the Governor on May 30, 2025 are confirmed by the official bill history (NELIS, https://www.leg.state.nv.us/App/NELIS/REL/83rd2025/Bill/12421/Overview ). The effective date (October 1, 2025) is also stated at the bottom of the same official bill history. LegiScan lists it too (https://legiscan.com/NV/bill/AB329/2025 ). Clark County DA page: https://www.clarkcountynv.gov/government/departments/district_attorney/divisions/victim_witness_assistance/victim-compensation"
   },
   {
     "id": "VOC-EXAM-001",
@@ -92,5 +92,632 @@
     "reviewer": "Mikey Atwood (reviewed the rev. 4/15/2026 text); not checked against the official NRS site",
     "status": "Confirm",
     "note": "Also: initial medical care for physical injuries from sexual assault, if provided within 72 hours, is county-paid and not charged to the victim (NRS 217.300(1), (3)). Counseling and treatment approved by the county (NRS 217.310) do require a police report or a forensic exam, so do not say counseling needs no report."
+  },
+  {
+    "id": "COUNSEL-310-001",
+    "claim": "After a sexual assault, a victim may apply to the county board of commissioners for medical treatment and counseling at county expense, with an affidavit (NRS 217.310(1), (2)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-217.html#NRS217Sec310",
+    "date_checked": "2026-11-02",
+    "reviewer": "Not yet reviewed (text checked against rev. 4/15/2026 chapter)",
+    "status": "Confirm",
+    "note": "Drafted for the six-step guide. Text from the official chapter. County treatment is limited by NRS 217.310-217.340."
+  },
+  {
+    "id": "COUNSEL-310-002",
+    "claim": "County-approved treatment requires that the victim file a police report or submit to a forensic medical exam (NRS 217.310(4)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-217.html#NRS217Sec310",
+    "date_checked": "2026-11-02",
+    "reviewer": "Not yet reviewed (text checked against rev. 4/15/2026 chapter)",
+    "status": "Confirm",
+    "note": "This applies to county-approved treatment, not to the forensic exam itself (see COUNSEL-300-003)."
+  },
+  {
+    "id": "COUNSEL-340-001",
+    "claim": "A county may approve treatment only if the application is made within 60 days after the sexual assault, or the assault was reported to police within 3 days (NRS 217.340).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-217.html#NRS217Sec340",
+    "date_checked": "2026-11-02",
+    "reviewer": "Not yet reviewed (text checked against rev. 4/15/2026 chapter)",
+    "status": "Confirm",
+    "note": "Either condition is enough. The 3-day report window can start later if a report could not reasonably have been made sooner."
+  },
+  {
+    "id": "COUNSEL-300-001",
+    "claim": "The county pays for initial medical care for physical injuries from a sexual assault if the care is provided not later than 72 hours after the victim first arrives for treatment (NRS 217.300(1)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-217.html#NRS217Sec300",
+    "date_checked": "2026-11-02",
+    "reviewer": "Not yet reviewed (text checked against rev. 4/15/2026 chapter)",
+    "status": "Confirm",
+    "note": "Initial care costs must not be charged directly to the victim (NRS 217.300(3)(a))."
+  },
+  {
+    "id": "COUNSEL-300-002",
+    "claim": "Forensic medical exam costs must not be charged directly to the victim (NRS 217.300(2), (4)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-217.html#NRS217Sec300",
+    "date_checked": "2026-11-02",
+    "reviewer": "Not yet reviewed (text checked against rev. 4/15/2026 chapter)",
+    "status": "Confirm",
+    "note": "Paid from the Victims of Crime fund, or by the county if the fund cannot cover it."
+  },
+  {
+    "id": "COUNSEL-300-003",
+    "claim": "Filing a report with a law enforcement agency is not a prerequisite for a forensic medical exam (NRS 217.300(5)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-217.html#NRS217Sec300",
+    "date_checked": "2026-11-02",
+    "reviewer": "Not yet reviewed (text checked against rev. 4/15/2026 chapter)",
+    "status": "Confirm",
+    "note": "Same rule in NRS 217.405(3) for strangulation exams."
+  },
+  {
+    "id": "COUNSEL-300-004",
+    "claim": "A forensic medical examination is an examination by a medical provider to obtain evidence from a victim of sexual assault (NRS 217.300(9)(a)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-217.html#NRS217Sec300",
+    "date_checked": "2026-11-02",
+    "reviewer": "Not yet reviewed (text checked against rev. 4/15/2026 chapter)",
+    "status": "Confirm",
+    "note": "Definition only."
+  },
+  {
+    "id": "COUNSEL-480-001",
+    "claim": "Each county must provide counseling for victims of sexual abuse and relatives living with them, on request (NRS 217.480(1)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-217.html#NRS217Sec480",
+    "date_checked": "2026-11-02",
+    "reviewer": "Not yet reviewed (text checked against rev. 4/15/2026 chapter)",
+    "status": "Confirm",
+    "note": "Sexual abuse is defined by NRS 432B.100 (minors). Used for the minors path."
+  },
+  {
+    "id": "FICT-462-001",
+    "claim": "A victim of sexual assault may apply to the Division for a fictitious address, with specific evidence of the assault (NRS 217.462(1), (2)(a), (4)). The Division approves or denies within 5 business days (NRS 217.462(5)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-217.html#NRS217Sec462",
+    "date_checked": "2026-11-02",
+    "reviewer": "Not yet reviewed (text checked against rev. 4/15/2026 chapter)",
+    "status": "Confirm",
+    "note": "Evidence can be a conviction record or a protective order (NRS 217.462(4))."
+  },
+  {
+    "id": "CENTER-096-001",
+    "claim": "Nevada law provides for a statewide center that offers referrals, case management, advocacy, and a call center for victims, to the extent money is available (NRS 217.096(1)-(2)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-217.html#NRS217Sec096",
+    "date_checked": "2026-11-02",
+    "reviewer": "Not yet reviewed (text checked against rev. 4/15/2026 chapter)",
+    "status": "Confirm",
+    "note": "The center is designated by the Division, so the page must not name it until it is designated and verified."
+  },
+  {
+    "id": "FEES-140-001",
+    "claim": "A hearing officer may allow attorney fees in a compensation case, but not more than 10 percent of the award (NRS 217.140(1)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-217.html#NRS217Sec140",
+    "date_checked": "2026-11-02",
+    "reviewer": "Not yet reviewed (text checked against rev. 4/15/2026 chapter)",
+    "status": "Confirm",
+    "note": "Used for the questions-to-ask-an-attorney list."
+  },
+  {
+    "id": "COMP-200-001",
+    "claim": "Compensation may cover medical expenses, expenses for psychological counseling, loss of earnings for up to 52 weeks, and funeral expenses (NRS 217.200(1)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-217.html#NRS217Sec200",
+    "date_checked": "2026-11-02",
+    "reviewer": "Not yet reviewed (text checked against rev. 4/15/2026 chapter)",
+    "status": "Confirm",
+    "note": "\"May\" in the statute: the compensation officer decides. Not a guarantee."
+  },
+  {
+    "id": "COMP-MINOR-001",
+    "claim": "A minor who was injured may apply for compensation until 60 months after reaching age 21 (NRS 217.100(1)(b)). A parent or guardian may apply for the minor (NRS 217.100(4)(a)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-217.html#NRS217Sec100",
+    "date_checked": "2026-11-02",
+    "reviewer": "Not yet reviewed (text checked against rev. 4/15/2026 chapter)",
+    "status": "Confirm",
+    "note": "Reflects AB 329 (2025), enrolled Section 1."
+  },
+  {
+    "id": "SAFE-TEST-001",
+    "claim": "A drink test strip cannot prove that a drink was safe or unsafe.",
+    "source_url": "",
+    "date_checked": "",
+    "reviewer": "Not yet reviewed",
+    "status": "Confirm",
+    "note": "Partial sources only. Health Canada says fentanyl test strips may not detect all drugs (https://recalls-rappels.canada.ca/en/alert-recall/health-canada-reminds-canadians-limitations-fentanyl-test-strips-being-used-check). A manufacturer insert says a GHB strip reads negative below 10 ug/mL and that a negative result does not show the level is safe. No US federal source (CDC, NIH, SAMHSA) found yet. NRS 200.366 does not address test strips. Expert review (FHC-29). Scenario 2."
+  },
+  {
+    "id": "TIMING-001",
+    "claim": "Tell the hospital what happened and seek an exam soon. We cannot give a number of days.",
+    "source_url": "",
+    "date_checked": "",
+    "reviewer": "Not yet reviewed",
+    "status": "Confirm",
+    "note": "Guidance, not a fact. CONFLICT for expert review (FHC-29): TIMING-002 gives a 120-hour evidence window, but scenario 7 says the page gives no number. Decide whether the page can say the window exists without telling the visitor a deadline."
+  },
+  {
+    "id": "ANON-001",
+    "claim": "An anonymous option (for example, a Jane Doe report or exam) may be available. Ask the hospital or an advocate.",
+    "source_url": "",
+    "date_checked": "",
+    "reviewer": "Not yet reviewed",
+    "status": "Confirm",
+    "note": "NRS 200.3772 (SA-PSEUDO-001) covers pseudonyms on police and court files only. Nothing supplied yet covers a hospital or anonymous exam. Keep this claim unsourced until that is found. Scenario 4."
+  },
+  {
+    "id": "ADV-001",
+    "claim": "An advocate can explain your options and help you talk with the hospital and police.",
+    "source_url": "",
+    "date_checked": "",
+    "reviewer": "Not yet reviewed",
+    "status": "Confirm",
+    "note": "Needs a source (a Clark County advocacy program). Related: CENTER-096-001."
+  },
+  {
+    "id": "MINOR-REPORT-001",
+    "claim": "SUPERSEDED by MR-001 to MR-003. The old wording 'Providers must report abuse of minors' is too broad. Do not use.",
+    "source_url": "",
+    "date_checked": "",
+    "reviewer": "Not yet reviewed",
+    "status": "Confirm",
+    "note": "Expected in NRS chapter 432B (not yet read). Scenario 8. Confirm wording only."
+  },
+  {
+    "id": "SA-DEF-001",
+    "claim": "A person commits sexual assault by subjecting another person to sexual penetration against the victim's will, or under conditions in which the perpetrator knows or should know that the victim is mentally or physically incapable of resisting or understanding the nature of the conduct (NRS 200.366(1)(a)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec366",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.366 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Text from NRS 200.366 (sexual assault definition). The incapacity clause is the one that covers a victim who was drugged or otherwise unable to resist. Scenario 2 and the safety and evidence screens may need this."
+  },
+  {
+    "id": "SA-DEF-002",
+    "claim": "A person who commits a sexual penetration upon a child under 14 years of age commits sexual assault (NRS 200.366(1)(b)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec366",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.366 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Used for the minors path. Keep page wording close to the statute. The statute does not mention consent for children under 14, so do not add a consent statement the statute does not make."
+  },
+  {
+    "id": "SA-DEF-003",
+    "claim": "Sexual assault is a category A felony (NRS 200.366(2)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec366",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.366 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Background only. Not needed on the page unless a screen explains reporting consequences."
+  },
+  {
+    "id": "SA-PSEUDO-001",
+    "claim": "A victim of a sexual offense may choose a pseudonym to use instead of the victim's name on all files, records, and documents about the offense, including police reports, court records, and media releases (NRS 200.3772(1)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec3772",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.364 to 200.3784 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "This covers police and court files. It does not say the hospital record uses a pseudonym. Use it for the anonymous-option screen, not for medical records."
+  },
+  {
+    "id": "SA-PSEUDO-002",
+    "claim": "To use a pseudonym, the victim files a form with the law enforcement agency investigating the offense. The agency provides the form (NRS 200.3772(2)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec3772",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.364 to 200.3784 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Used for the reporting-options step."
+  },
+  {
+    "id": "SA-CONF-001",
+    "claim": "Information that reveals the identity of a victim of a sexual offense, including name, address, telephone number, and photograph, is confidential in court records, investigative data, and criminal history records (NRS 200.3771(1)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec3771",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.364 to 200.3784 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Exceptions: the defendant's attorney, and a court order (NRS 200.3771(2)-(3))."
+  },
+  {
+    "id": "SA-CONF-002",
+    "claim": "Confidentiality of victim identity does not stop the media from publishing or broadcasting information about a sexual offense (NRS 200.3771(4)(a)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec3771",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.364 to 200.3784 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Use this so the page does not promise full secrecy."
+  },
+  {
+    "id": "SA-CONF-003",
+    "claim": "The confidentiality protections do not apply if the victim waives them in writing (NRS 200.3774).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec3774",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.364 to 200.3784 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "A written waiver ends the protection. Tell the victim this before they sign anything."
+  },
+  {
+    "id": "SA-VIC-001",
+    "claim": "On written request by the alleged victim, the prosecuting attorney must timely inform the victim of any pretrial disposition and the final disposition of the case (NRS 200.3784(1)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec3784",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.364 to 200.3784 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Applies to a trial on a charge of sexual assault. The victim must ask in writing."
+  },
+  {
+    "id": "SA-VIC-002",
+    "claim": "If a defendant is found guilty and the court restricts contact with the victim, the clerk of the court keeps a record of the order and gives a certified copy to the victim (NRS 200.3784(2)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec3784",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.364 to 200.3784 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Applies after a guilty finding only."
+  },
+  {
+    "id": "SA-KIT-001",
+    "claim": "A sexual assault forensic evidence kit means the forensic evidence obtained from a forensic medical examination (NRS 200.364(7)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec364",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.364 to 200.3784 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Use for the evidence step. Tracking and handling of kits are in NRS 200.3786 and 200.3788, not yet supplied."
+  },
+  {
+    "id": "SA-DEF-004",
+    "claim": "A sexual offense includes sexual assault (NRS 200.366) and statutory sexual seduction (NRS 200.368) (NRS 200.364(8)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec364",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.364 to 200.3784 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Definition only."
+  },
+  {
+    "id": "SA-SPOUSE-001",
+    "claim": "It is no defense to a charge of sexual assault that the perpetrator was married to the victim, if the assault was committed by force or by the threat of force (NRS 200.373).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec373",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.368 to 200.37835 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Use for the reporting-options screen if a visitor asks whether a spouse can be charged."
+  },
+  {
+    "id": "SA-FIND-001",
+    "claim": "The Legislature finds that if the fear of public identification and invasion of privacy is not addressed, victims may refrain from reporting sexual offenses (NRS 200.377(2)). The Legislature also states a compelling interest in victims reporting, cooperating, and testifying (NRS 200.377(1)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec377",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.368 to 200.37835 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "NRS 200.377 is a statement of findings, not a duty. It does not require reporting, cooperation, or testimony from the victim. Do not write it as a requirement on the page. CLAUDE.md's old 'with cooperation' language is not supported by this section."
+  },
+  {
+    "id": "SA-ORDER-001",
+    "claim": "A person who petitions a court for a temporary or extended protective order under NRS 200.378 does not pay court costs and fees up front. The court may assess them against the other party later (NRS 200.3781(1)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec3781",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.368 to 200.37835 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "The court may reduce or waive costs."
+  },
+  {
+    "id": "SA-ORDER-002",
+    "claim": "The clerk of the court must give the person who petitions for a protective order, free of cost, information about the availability of orders, how to apply, and the right to proceed without a lawyer (NRS 200.3781(2)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec3781",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.368 to 200.37835 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Used for the safety step. Orders are issued under NRS 200.378, which is not yet supplied."
+  },
+  {
+    "id": "SA-ORDER-003",
+    "claim": "A person who obtains a protective order under NRS 200.378 is not charged a fee to have it served in Nevada (NRS 200.3781(3)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec3781",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.368 to 200.37835 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Definition of 'served' is not in this text."
+  },
+  {
+    "id": "SA-ORDER-004",
+    "claim": "A temporary protective order expires within a time set by the court, not more than 30 days. An extended order expires within a time set by the court, not more than 3 years (NRS 200.3782(1), (3)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec3782",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.368 to 200.37835 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Use the exact limits if the page explains order length."
+  },
+  {
+    "id": "SA-ORDER-005",
+    "claim": "A peace officer may arrest a person without a warrant if the officer has probable cause to believe an order under NRS 200.378 was issued to that person, the person was served with it, and the person is violating it (NRS 200.3783(2)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec3783",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.368 to 200.37835 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Used for the safety step: a violated order can lead to arrest."
+  },
+  {
+    "id": "KIT-001",
+    "claim": "Within 72 hours after a forensic medical examination, the medical provider must notify the law enforcement agency with jurisdiction, and that agency must take possession of the sexual assault forensic evidence kit (NRS 200.3786(1)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec3786",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.378 to 200.3788 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "IMPORTANT for expert review (FHC-29): the kit can go to police whether or not the visitor has decided to report. The page must say this plainly, without implying the kit stays private."
+  },
+  {
+    "id": "KIT-002",
+    "claim": "The law enforcement agency must submit the kit to the forensic laboratory within 30 days after receiving notice, except a noninvestigatory kit for a victim who chose to remain anonymous (NRS 200.3786(3)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec3786",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.378 to 200.3788 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Use with KIT-003 for the anonymous option. 'Noninvestigatory' is not defined in this text."
+  },
+  {
+    "id": "KIT-003",
+    "claim": "The 30-day lab submission requirement does not apply to a noninvestigatory kit for a victim who has chosen to remain anonymous (NRS 200.3786(3)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec3786",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.378 to 200.3788 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Does not say how to choose anonymity. Ask the expert and the hospital how this works in practice."
+  },
+  {
+    "id": "KIT-004",
+    "claim": "After submitting a kit to the lab, the law enforcement agency must notify the victim of the information in subsections 1, 2, and 3 of NRS 200.3786 (NRS 200.3786(5)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec3786",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.378 to 200.3788 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Notice covers the information in subsections 1, 2 and 3."
+  },
+  {
+    "id": "KIT-005",
+    "claim": "The forensic laboratory must test a kit within 120 days after receiving it, unless the victim requests in writing that the genetic marker analysis be deferred (NRS 200.3786(6)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec3786",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.378 to 200.3788 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Deferral is under NRS 178A.220 (not supplied)."
+  },
+  {
+    "id": "KIT-006",
+    "claim": "A victim may anonymously track the status and location of the kit by telephone or on a website (NRS 200.3788(2)(c)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec3788",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.378 to 200.3788 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Confirm that the tracking program is live (NRS 200.3788(1)) and find the phone number or website before the page links to it."
+  },
+  {
+    "id": "PO-001",
+    "claim": "A person who reasonably believes a sexual assault was committed against them may ask a court for a temporary or extended order directing the alleged perpetrator to stay away from the victim and not contact or threaten the victim (NRS 200.378(1)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec378",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.378 to 200.3788 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Used for the safety step. Clerk information is in SA-ORDER-002."
+  },
+  {
+    "id": "PO-002",
+    "claim": "A temporary protective order may be granted with or without notice to the other party. An extended order requires notice and a hearing (NRS 200.378(3)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec378",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.378 to 200.3788 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Explain the difference only if the page covers orders in detail."
+  },
+  {
+    "id": "PO-003",
+    "claim": "Intentionally violating a temporary protective order is a gross misdemeanor. Violating an extended order is a category C felony (NRS 200.378(5)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-200.html#NRS200Sec378",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 200.378 to 200.3788 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Background for the safety step. Unless a more severe penalty applies."
+  },
+  {
+    "id": "MR-001",
+    "claim": "A person in a listed professional or occupational role who knows, or has reasonable cause to believe, that a child has been abused or neglected must report it to a child welfare agency or a law enforcement agency, and must do so within 24 hours (NRS 432B.220(1)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-432b.html#NRS432BSec220",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 432B.220 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "The duty is on the listed persons in NRS 432B.220(4), not on every adult. Use this for the minors path. Do not imply that a survivor of past abuse must report. The text does not address adults reporting abuse that happened in childhood. Ask the expert (FHC-29)."
+  },
+  {
+    "id": "MR-002",
+    "claim": "The listed persons include licensed health care providers, school employees, child care staff, law enforcement officers, probation officers, and attorneys (subject to NRS 432B.225). Clergy must report except when they learn of the abuse in a confession (NRS 432B.220(4)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-432b.html#NRS432BSec220",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 432B.220 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "The list is long. Summarize it on the page and link to the statute, rather than copying every category."
+  },
+  {
+    "id": "MR-003",
+    "claim": "Any other person may make a report of abuse or neglect of a child (NRS 432B.220(5)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-432b.html#NRS432BSec220",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 432B.220 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Use this to tell a visitor that they may report, not that they must."
+  },
+  {
+    "id": "MR-004",
+    "claim": "A person who knowingly and willfully fails to make a required report is guilty of a misdemeanor for a first violation, and a gross misdemeanor for each later violation (NRS 432B.240).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-432b.html#NRS432BSec240",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 432B.240 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Background for professionals. Not needed on the survivor-facing page."
+  },
+  {
+    "id": "MR-005",
+    "claim": "A report may be made by telephone, or by any other oral, written, or electronic means that a reasonable person would consider reliable and swift (NRS 432B.230(1)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-432b.html#NRS432BSec230",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 432B.230 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "The report should include the child's name and address, the abuse, and the person alleged, if known (NRS 432B.230(2))."
+  },
+  {
+    "id": "MR-006",
+    "claim": "The Division of Child and Family Services maintains a toll-free telephone center to receive reports of child abuse or neglect, 24 hours a day, 7 days a week (NRS 432B.200(1)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-432b.html#NRS432BSec200",
+    "date_checked": "2026-11-02",
+    "reviewer": "Not yet reviewed",
+    "status": "Confirm",
+    "note": "The statute gives no phone number. Find the current toll-free number on the Division's site and verify it by calling before the page shows it."
+  },
+  {
+    "id": "MR-007",
+    "claim": "A person who makes a report, or takes certain related actions, in good faith is immune from civil or criminal liability, and good faith is presumed (NRS 432B.160(1)(a), (3)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-432b.html#NRS432BSec160",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 432B.160 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Background for reporters. Helps a visitor who worries about being sued for a report made in good faith."
+  },
+  {
+    "id": "MR-008",
+    "claim": "Sexual abuse of a child includes sexual assault under NRS 200.366, statutory sexual seduction under NRS 200.368, lewdness with a child, incest, and certain other acts (NRS 432B.100).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-432b.html#NRS432BSec100",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 432B.100 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Defines 'sexual abuse' for the minors path and NRS 217.480."
+  },
+  {
+    "id": "MR-009",
+    "claim": "A person required to report may not use the privileges in NRS chapter 49 to avoid making the report (NRS 432B.250).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-432b.html#NRS432BSec250",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 432B.250 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Background for professionals. Not needed on the survivor-facing page."
+  },
+  {
+    "id": "MR-010",
+    "claim": "A person has 'reasonable cause to believe' when a reasonable person, knowing the surrounding facts, would believe the act or condition exists or has occurred (NRS 432B.121(1)).",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-432b.html#NRS432BSec121",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (supplied the NRS 432B.121 text; not yet checked against the official NRS site)",
+    "status": "Confirm",
+    "note": "Definition only. Use if the page explains the reporting threshold."
+  },
+  {
+    "id": "CPS-STATE-001",
+    "claim": "The Nevada Division of Child and Family Services child abuse hotline (toll-free): 1-833-571-1041.",
+    "source_url": "https://dcfs.nv.gov/Tips/CA/ChildAbuse/",
+    "source_url_2": "https://prd.icarol.com/resourceview.html?orgNum=89125&id=70081388&token=b80fef46-c078-40b8-93eb-bd5957603940#/",
+    "date_checked": "",
+    "reviewer": "Not yet reviewed (not called)",
+    "status": "Confirm",
+    "note": "Listed as toll-free in the DCFS directory entry (last verified March 10, 2026). The directory is a third-party aggregator, so confirm on dcfs.nv.gov and by calling before the page shows it. NRS 432B.200 requires a 24/7 toll-free center, so this is the likely statewide line."
+  },
+  {
+    "id": "CPS-CLARK-001",
+    "claim": "Clark County (Las Vegas area) 24/7 child abuse and neglect hotline: 702-399-0081.",
+    "source_url": "https://www.clarkcountynv.gov/residents/family_services/child-abuse",
+    "source_url_2": "https://prd.icarol.com/resourceview.html?orgNum=89125&id=70081388&token=b80fef46-c078-40b8-93eb-bd5957603940#/",
+    "date_checked": "",
+    "reviewer": "Not yet reviewed (not called)",
+    "status": "Confirm",
+    "note": "CONFLICT: the DCFS directory lists 702-399-0081 as a 'Business Line' for Clark County, not as a 24/7 hotline. Call and confirm which it is before the page labels it 24/7."
+  },
+  {
+    "id": "CPS-WASH-001",
+    "claim": "Washoe County (Reno area) 24/7 child abuse and neglect hotline: 1-833-900-SAFE (7233).",
+    "source_url": "https://www.washoecounty.gov/hsa/childrens_services/child_protective_services/reporting_child_abuse_and_neglect.php",
+    "source_url_2": "https://prd.icarol.com/resourceview.html?orgNum=89125&id=70081388&token=b80fef46-c078-40b8-93eb-bd5957603940#/",
+    "date_checked": "",
+    "reviewer": "Not yet reviewed (not called)",
+    "status": "Confirm",
+    "note": "CONFLICT: the DCFS directory lists 833-900-7233 as a 'Hotline' under 'Other Counties', not under Washoe. Confirm with Washoe County Human Services before use. Washoe is not the Clark County visitor's area."
+  },
+  {
+    "id": "CPS-OTHER-001",
+    "claim": "Other Nevada counties: child abuse reports can be made to the statewide line, 1-833-571-1041.",
+    "source_url": "https://prd.icarol.com/resourceview.html?orgNum=89125&id=70081388&token=b80fef46-c078-40b8-93eb-bd5957603940#/",
+    "date_checked": "",
+    "reviewer": "Not yet reviewed (not called)",
+    "status": "Confirm",
+    "note": "The directory lists 833-571-1041 under 'Other Counties' (Toll Free). This may be the same number as the statewide line. Confirm before the page treats them as different."
+  },
+  {
+    "id": "CRISIS-CSS-001",
+    "claim": "Crisis Support Services of Nevada 24/7 statewide crisis support line: 1-833-803-1183.",
+    "source_url": "https://cssnv.org/child-abuse/",
+    "source_url_2": "https://prd.icarol.com/resourceview.html?orgNum=89125&id=70081388&token=b80fef46-c078-40b8-93eb-bd5957603940#/",
+    "date_checked": "",
+    "reviewer": "Not yet reviewed (not called)",
+    "status": "Confirm",
+    "note": "CONFLICT: the DCFS directory lists 833-803-1183 as 'After Hours' under Washoe County. The cssnv.org page calls it a statewide crisis line. It is a crisis line, not the child abuse report line, unless confirmed otherwise."
+  },
+  {
+    "id": "TIMING-002",
+    "claim": "Evidence collection after a sexual assault is commonly recommended within 120 hours of the assault. Limits vary by evidence type (for example, 72 hours for anal evidence and 24 hours for oral evidence), and collection may still be possible after that.",
+    "source_url": "https://depts.washington.edu/hcsats/PDF/Adult%20Adolescent%20Recommended%20Guidelines%202010.pdf",
+    "source_url_2": "https://www.sakitta.org/effective-practices/docs/Considerations-for-Optimal-Timeframes-for-DNA-Forensic-Evidence.pdf",
+    "date_checked": "2026-11-02",
+    "reviewer": "Not yet reviewed",
+    "status": "Confirm",
+    "note": "Sources are Washington State adult guidelines (2010) and a DOJ-funded technical assistance project citing NIJ experts. Not yet the federal DOJ National Protocol, which should be checked next. Scenario 7 conflict: see TIMING-001. Evidence windows are not a legal deadline."
+  },
+  {
+    "id": "SAFE-TEST-002",
+    "claim": "A negative result from a drink test strip does not show that a drink is safe, and the strip may not detect every substance (manufacturer insert; Health Canada on test strip limits).",
+    "source_url": "https://recalls-rappels.canada.ca/en/alert-recall/health-canada-reminds-canadians-limitations-fentanyl-test-strips-being-used-check",
+    "source_url_2": "https://cdn.shopify.com/s/files/1/0014/0214/2783/files/Drink_Spike_Multi_Panel_Insert.pdf",
+    "date_checked": "2026-11-02",
+    "reviewer": "Not yet reviewed",
+    "status": "Confirm",
+    "note": "Manufacturer insert is not an authority. Health Canada is not a US source. Find CDC, NIH, or SAMHSA guidance before the page uses this claim."
+  },
+  {
+    "id": "ADV-RJC-001",
+    "claim": "The Resiliency & Justice Center is a multi-agency resource for healing and support for survivors of crime in Nevada. Partners include Clark County, Legal Aid Center of Southern Nevada, the State of Nevada, and the LVMPD Victim Services Unit.",
+    "source_url": "https://resiliencyandjustice.org/about-us/",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (provided the about-us text; not yet checked against the live page)",
+    "status": "Confirm",
+    "note": "The page says the center serves all survivors of crime, and also names the Route 91 and UNLV shootings. Do not describe it as only for those events. Awards (DOJ OVC 2021, Congressional caucus 2023) are self-reported on the site; leave them off the page unless verified. No phone number or address yet; call and verify before listing."
+  },
+  {
+    "id": "ADV-VWAC-001",
+    "claim": "The Clark County District Attorney's Victim/Witness Assistance Center (VWAC) supports victims and witnesses through court proceedings.",
+    "source_url": "https://www.clarkcountynv.gov/government/departments/district_attorney/divisions/victim_witness_assistance/",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (confirmed the page exists; description taken from a Gemini list, not yet compared to page text)",
+    "status": "Confirm",
+    "note": "Compare the page text before the description goes on the page. No phone number yet; call and verify (listing rule)."
+  },
+  {
+    "id": "ADV-LACSN-001",
+    "claim": "Legal Aid Center of Southern Nevada (LACSN) provides legal aid services in southern Nevada.",
+    "source_url": "https://www.lacsn.org/",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (confirmed the page exists); designation not confirmed",
+    "status": "Confirm",
+    "note": "DO NOT describe LACSN as a statewide victim assistance center. The source said the designation runs through Sept. 30, 2026, which has passed. The LACSN home page does not mention the designation (checked Nov 2, 2026). Confirm renewal with the state before using that wording. Legal Aid Center is now part of the Resiliency & Justice Center (see ADV-RJC-001), so describe LACSN under that name."
+  },
+  {
+    "id": "ADV-LVMPD-001",
+    "claim": "The Las Vegas Metropolitan Police Department Victim Services unit and the Southern Nevada Family Justice Center provide on-scene and investigative victim advocacy.",
+    "source_url": "https://www.clarkcountynv.gov/government/departments/district_attorney/divisions/victim_witness_assistance/community-contact-information",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (confirmed the page exists; description taken from a Gemini list, not yet compared to page text)",
+    "status": "Confirm",
+    "note": "Compare the page text. No phone number yet; call and verify."
+  },
+  {
+    "id": "ADV-HPD-001",
+    "claim": "The Henderson Police Department Victim Witness Advocate Program provides crisis intervention, court updates, and community referrals for victims in Henderson.",
+    "source_url": "https://www.cityofhenderson.com/government/departments/police/victim-witness-advocate",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (confirmed the page exists; description taken from a Gemini list, not yet compared to page text)",
+    "status": "Confirm",
+    "note": "Local to Henderson only. Compare the page text. No phone number yet; call and verify."
+  },
+  {
+    "id": "ADV-VOCP-SAVA-001",
+    "claim": "The Nevada Victims of Crime Program (VOCP) helps cover violent crime expenses, and Clark County SAVA provides support for sexual assault counseling and treatment.",
+    "source_url": "https://www.clarkcountynv.gov/government/departments/district_attorney/divisions/victim_witness_assistance/victim-compensation",
+    "date_checked": "2026-11-02",
+    "reviewer": "Mikey Atwood (confirmed the page exists; description taken from a Gemini list, not yet compared to page text)",
+    "status": "Confirm",
+    "note": "The compensation rules are in VOC-LAW-001 (statute). Compare the SAVA wording on the page before using it. The statute covers county-approved counseling under NRS 217.310 (COUNSEL-310-001), so tie SAVA to that."
   }
 ]
