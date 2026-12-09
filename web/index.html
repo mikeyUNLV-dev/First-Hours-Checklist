@@ -34,9 +34,12 @@
     <section class="notice" aria-labelledby="read-first">
       <h2 id="read-first">Read this first</h2>
       <p>This page is informational only, and not legal or medical advice. Every choice is yours, and you can skip any part.</p>
+      <p>You can save or print the checklist if needed.</p>
+      <p><button type="button" id="print-button" class="print-button no-print" hidden>Print or save as PDF</button></p>
     </section>
 
     <section class="steps" id="steps" aria-label="Steps">
+      <nav id="steps-jump" class="steps-jump" aria-label="Jump to a screen" hidden></nav>
       <p id="steps-progress" class="steps-progress" aria-live="polite"></p>
       <div id="steps-screen" class="steps-screen"></div>
       <p id="steps-fallback">If the steps do not show, call RAINN at <a href="tel:800-656-4673">800-656-4673</a>.</p>
@@ -46,6 +49,8 @@
         <button type="button" id="steps-prev">Back</button>
       </div>
     </section>
+
+    <section class="print-view" id="print-view" aria-label="Printable checklist"></section>
 
     <section class="lookup" aria-labelledby="find-help">
       <h2 id="find-help">Find help near you</h2>

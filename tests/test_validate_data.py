@@ -88,6 +88,10 @@ class FormatTests(unittest.TestCase):
         self.assertTrue(any("languages" in e for e in errors_for(dict(GOOD_ENTRY, languages=[]))))
         self.assertTrue(any("offers" in e for e in errors_for(dict(GOOD_ENTRY, offers="Advocacy"))))
 
+    def test_free_text_tags_are_rejected(self):
+        self.assertTrue(any("not in fixed list" in e for e in errors_for(dict(GOOD_ENTRY, offers=["Free-text service"]))))
+        self.assertTrue(any("not in fixed list" in e for e in errors_for(dict(GOOD_ENTRY, languages=["Klingon"]))))
+
     def test_bad_date_format_is_reported(self):
         entry = dict(GOOD_ENTRY, last_verified="10/01/2026")
         self.assertTrue(any("last_verified" in e for e in errors_for(entry)))

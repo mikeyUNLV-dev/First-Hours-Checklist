@@ -1,5 +1,8 @@
 # CLAUDE.md — First-Hours Checklist
 
+**Current version: 1.2** (2026-12-09). 1.2 = ZIP search with verified resources and statewide hotlines. 1.1 = guide update. 1.0 = initial go-live on Cloudflare Pages. Release history and
+open items: `docs/RELEASE_NOTES.md`, `docs/TODO_joy_feedback.md`.
+
 Private, static web page helping adult survivors of sexual assault in Clark County, NV through the
 first hours: safety, medical exam, evidence, reporting options, advocacy/legal help, next-days support.
 MIS 752 (UNLV, Fall 2026) project by Mikey Atwood. Idea from Joy Hoover (Cupcake Girls).
@@ -37,7 +40,7 @@ MIS 752 (UNLV, Fall 2026) project by Mikey Atwood. Idea from Joy Hoover (Cupcake
   and verified resource entries go on the page. AI output is a draft, never verification.
   Never invent phone numbers, hours, orgs, time windows, or legal rules.
   **Review mode (user decision, 2026-12-02):** step and minors-path sentences whose claims are
-  `Confirm` also show, in red text, marked `pending: true` in `web/data/steps.js`. `Do not use` claims
+  `Confirm` also show, in italics (note: "Italicized text is pending verification from a SANE nurse."), marked `pending: true` in `web/data/steps.js`. `Do not use` claims
   never show, and resource entries stay verified-only. Remove review mode (back to Verified-only)
   before expert sign-off and public launch.
 - **Never rank lawyers.** "List, then highlight, never rank." Free/low-cost help first, then private
@@ -68,9 +71,12 @@ MIS 752 (UNLV, Fall 2026) project by Mikey Atwood. Idea from Joy Hoover (Cupcake
 
 ## 4. Page flow
 1. Open page → quick exit + hotline banner visible. 2. "Read this first" notice (information, not
-advice). 3. Six skippable steps, one screen each: **safety; medical care & exam; evidence & testing;
-reporting options; advocacy & legal help; support in the next days.** Plus a minors path, the
-advocate-vs-attorney explainer, and a "questions to ask an attorney" list. 4. ZIP entry → nearby
+advice). 3. Under-18 screen first ("If you were under 18", then Next). Then six skippable steps, one
+screen each: **safety; medical care & exam; evidence & testing; reporting options; advocacy & legal
+help (includes the "questions to ask an attorney" list); support in the next days.** Each step's lines
+are grouped under Medical care, Evidence, and Your choice, and each step shows Time-sensitive or Optional
+(time-sensitive only when its claims are Verified; "Time-sensitive, but optional" while pending).
+The separate advocate screen was removed in v1.1. 4. ZIP entry → nearby
 verified resources. 5. Every fact shows source + last-checked date.
 
 ## 5. Repo structure (target)
@@ -87,7 +93,7 @@ docs/expert_signoff.md              reviewer sign-off
 ```
 Resource entry fields: name, type, phone, address, zip, hours, languages, cost, offers,
 requires_police_report, highlights (each marked "stated by the firm" / "confirmed by us" + date),
-source, confirmed_how, last_verified, verified_by; attorneys add State Bar of Nevada standing + check date.
+source, confirmed_how, last_verified, verified_by; attorneys add State Bar of Nevada standing + check date. `offers` and `languages` must use the fixed tags in `lookup.js` (SERVICE_TAGS, LANGUAGE_TAGS; checked by `validate_data.py`). Optional: `services_note` (card "Details"), `statewide`. Cards show Last checked as a date only; no Cost line.
 `lookup.js`: filter by ZIP / language / service; free & low-cost first; bundled ZIP→coords table
 (no geocoding service). Every number comes from the table.
 

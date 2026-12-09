@@ -1,1 +1,335 @@
-[]
+[
+  {
+    "name": "Signs of HOPE, 24-hour sexual assault crisis hotline",
+    "type": "Sexual assault crisis line and advocacy",
+    "phone": "702-366-1640",
+    "address": "801 S. Rancho Dr., Ste. C-3, Las Vegas, NV 89106",
+    "zip": "89106",
+    "hours": "24/7 (sexual assault crisis hotline, per website)",
+    "cost": "Not stated: call to confirm",
+    "languages": [
+      "English"
+    ],
+    "offers": [
+      "Hotline",
+      "Advocacy",
+      "Counseling"
+    ],
+    "services_note": "Crisis response; prevention and education also offered.",
+    "requires_police_report": false,
+    "highlights": [
+      {
+        "text": "Website: sohlv.org. Email: community@sohlv.org.",
+        "basis": "stated by the firm",
+        "date": "2026-12-09"
+      }
+    ],
+    "source": "https://sohlv.org/contact",
+    "confirmed_how": "Phone number verified by project owner (12/9/2026). Address, hours, and services from the organization's website.",
+    "verified_by": "Project owner",
+    "last_verified": "2026-12-09"
+  },
+  {
+    "name": "SafeNest, 24/7 hotline (domestic violence and sexual assault)",
+    "type": "Domestic and sexual violence hotline and shelter",
+    "phone": "702-646-4981",
+    "address": "3900 Meadows Ln, Las Vegas, NV 89107 (administrative office)",
+    "zip": "89107",
+    "hours": "24/7 hotline. Office Monday to Friday, 8 a.m. to 5 p.m.",
+    "cost": "Not stated: call to confirm",
+    "languages": [
+      "English",
+      "Spanish",
+      "Other on request"
+    ],
+    "offers": [
+      "Hotline",
+      "Shelter",
+      "Advocacy",
+      "Counseling"
+    ],
+    "services_note": "Call or text the 24/7 hotline. Safety planning offered.",
+    "requires_police_report": false,
+    "highlights": [
+      {
+        "text": "Website: safenest.org. Office line 702-877-0133. Focus is domestic violence; the site says it also serves sexual assault survivors.",
+        "basis": "stated by the firm",
+        "date": "2026-12-09"
+      }
+    ],
+    "source": "https://safenest.org/services/24-7-domestic-violence-hotline/",
+    "confirmed_how": "Phone number verified by project owner (12/9/2026). Address, hours, and languages from the organization's website.",
+    "verified_by": "Project owner",
+    "last_verified": "2026-12-09"
+  },
+  {
+    "name": "University Medical Center (UMC), main line and Adult Emergency Department",
+    "type": "Hospital emergency department",
+    "phone": "702-383-2000",
+    "address": "1800 W. Charleston Blvd., Las Vegas, NV 89102",
+    "zip": "89102",
+    "hours": "Emergency room open 24 hours (per website)",
+    "cost": "Not stated: call to confirm",
+    "languages": [
+      "English"
+    ],
+    "offers": [
+      "Medical exam"
+    ],
+    "services_note": "Emergency care. Ask about the SANE exam.",
+    "requires_police_report": false,
+    "highlights": [
+      {
+        "text": "Emergency nurses' station on the website: 702-207-8200. The website does not list a SANE program; ask the hospital.",
+        "basis": "stated by the firm",
+        "date": "2026-12-09"
+      }
+    ],
+    "source": "https://www.umcsn.com/medical-services/umc-emergency-services/emergency-room",
+    "confirmed_how": "Phone number verified by project owner (12/9/2026). Address and hours from the organization's website. SANE availability not confirmed.",
+    "verified_by": "Project owner",
+    "last_verified": "2026-12-09"
+  },
+  {
+    "name": "Nevada Victims of Crime Program (VOCP)",
+    "type": "State compensation program",
+    "phone": "702-486-2740",
+    "address": "500 E. Warm Springs Rd., Ste. 100, Las Vegas, NV 89119",
+    "zip": "89119",
+    "hours": "Monday to Friday, 8 a.m. to 5 p.m.",
+    "cost": "Not stated: call to confirm",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "offers": [
+      "Compensation"
+    ],
+    "services_note": "Victim compensation application and help with it. Applications are available in English or Spanish.",
+    "requires_police_report": false,
+    "highlights": [
+      {
+        "text": "Applications are available in English or Spanish. A police report is one kind of evidence the program may accept; it is not required.",
+        "basis": "stated by the firm",
+        "date": "2026-12-09"
+      }
+    ],
+    "source": "https://voc.nv.gov/VOC/Application",
+    "confirmed_how": "Phone number verified by project owner (12/9/2026). Address, hours, and language from the organization's website.",
+    "verified_by": "Project owner",
+    "last_verified": "2026-12-09"
+  },
+  {
+    "name": "Clark County DA Victim Witness Assistance Center",
+    "type": "County victim services",
+    "phone": "702-671-2525",
+    "address": "301 E. Clark Ave., Ste. 100, Las Vegas, NV 89101 (mailing: 200 Lewis Ave., Box 552212)",
+    "zip": "89101",
+    "hours": "Monday to Friday, 7:30 a.m. to 4:30 p.m., except holidays",
+    "cost": "Not stated: call to confirm",
+    "languages": [
+      "English"
+    ],
+    "offers": [
+      "Advocacy",
+      "Compensation"
+    ],
+    "services_note": "SAVA application, VOCP application, court accompaniment, social service referrals.",
+    "requires_police_report": false,
+    "highlights": [
+      {
+        "text": "Email: DAVWAC@ClarkCountyDANV.gov. Handles Sexual Assault Victim Assistance (SAVA) and Victims of Crime Program applications.",
+        "basis": "stated by the firm",
+        "date": "2026-12-09"
+      }
+    ],
+    "source": "https://www.clarkcountynv.gov/government/departments/district_attorney/divisions/victim_witness_assistance/contact",
+    "confirmed_how": "Phone number verified by project owner (12/9/2026). Address, hours, and services from the county website.",
+    "verified_by": "Project owner",
+    "last_verified": "2026-12-09"
+  },
+  {
+    "name": "S.A.F.E. House, 24-hour hotline",
+    "type": "Domestic violence shelter and hotline",
+    "phone": "702-564-3227",
+    "address": "921 American Pacific Dr., Ste. 300, Henderson, NV 89014",
+    "zip": "89014",
+    "hours": "24-hour hotline",
+    "cost": "Not stated: call to confirm",
+    "languages": [
+      "English"
+    ],
+    "offers": [
+      "Hotline",
+      "Shelter",
+      "Counseling",
+      "Advocacy"
+    ],
+    "services_note": "Domestic violence services. Sexual assault services are not listed on the website.",
+    "requires_police_report": false,
+    "highlights": [
+      {
+        "text": "Main office line: 702-451-4203. Services are for domestic violence; sexual assault services are not listed on the website.",
+        "basis": "stated by the firm",
+        "date": "2026-12-09"
+      }
+    ],
+    "source": "https://www.safehousenv.org/",
+    "confirmed_how": "Hotline number verified by project owner (12/9/2026). Address and main line from the organization's website.",
+    "verified_by": "Project owner",
+    "last_verified": "2026-12-09"
+  },
+  {
+    "name": "Legal Aid Center of Southern Nevada (LACSN)",
+    "type": "Free legal aid",
+    "phone": "702-386-1070",
+    "address": "725 E. Charleston Blvd., Las Vegas, NV 89104",
+    "zip": "89104",
+    "hours": "Not stated: call to confirm",
+    "cost": "Not stated: call to confirm",
+    "languages": [
+      "English"
+    ],
+    "offers": [
+      "Legal help"
+    ],
+    "services_note": "Civil legal aid (see website for practice areas). TDD line: 702-386-1059. Sexual assault coverage not confirmed; ask when you call.",
+    "requires_police_report": false,
+    "highlights": [
+      {
+        "text": "TDD line: 702-386-1059. Sexual assault coverage not confirmed; ask when you call.",
+        "basis": "stated by the firm",
+        "date": "2026-12-09"
+      }
+    ],
+    "source": "https://www.lacsn.org/contact",
+    "confirmed_how": "Phone number verified by project owner (12/9/2026). Address and TDD line from the organization's website.",
+    "verified_by": "Project owner",
+    "last_verified": "2026-12-09"
+  },
+  {
+    "name": "Nevada Legal Services, Las Vegas office",
+    "type": "Free legal aid",
+    "phone": "702-386-0404",
+    "address": "Not confirmed: call to confirm",
+    "zip": "89101",
+    "hours": "Not stated: call to confirm",
+    "cost": "Not stated: call to confirm",
+    "languages": [
+      "English"
+    ],
+    "offers": [
+      "Legal help"
+    ],
+    "services_note": "Civil legal aid (see website for practice areas).",
+    "requires_police_report": false,
+    "highlights": [],
+    "source": "https://www.nevadalegalservices.org",
+    "confirmed_how": "Phone number verified by project owner (12/9/2026). The organization's website could not be read; address not confirmed.",
+    "verified_by": "Project owner",
+    "last_verified": "2026-12-09"
+  },
+  {
+    "name": "RTC fixed-route bus customer care",
+    "type": "Public transit",
+    "phone": "702-228-7433",
+    "address": "Not confirmed: call to confirm",
+    "zip": "89106",
+    "hours": "Not stated: call to confirm",
+    "cost": "Not stated: call to confirm",
+    "languages": [
+      "English"
+    ],
+    "offers": [
+      "Transportation"
+    ],
+    "services_note": "Fixed-route bus service.",
+    "requires_police_report": false,
+    "highlights": [],
+    "source": "https://www.rtcsnv.com",
+    "confirmed_how": "Phone number verified by project owner (12/9/2026). The organization's website could not be read.",
+    "verified_by": "Project owner",
+    "last_verified": "2026-12-09"
+  },
+  {
+    "name": "RTC-OnDemand paratransit",
+    "type": "Public transit",
+    "phone": "702-676-1801",
+    "address": "Not confirmed: call to confirm",
+    "zip": "89106",
+    "hours": "Not stated: call to confirm",
+    "cost": "Not stated: call to confirm",
+    "languages": [
+      "English"
+    ],
+    "offers": [
+      "Transportation"
+    ],
+    "services_note": "On-demand rides (RTC-OnDemand).",
+    "requires_police_report": false,
+    "highlights": [],
+    "source": "https://www.rtcsnv.com",
+    "confirmed_how": "Phone number verified by project owner (12/9/2026). The organization's website could not be read.",
+    "verified_by": "Project owner",
+    "last_verified": "2026-12-09"
+  },
+  {
+    "name": "Crisis Support Services of Nevada, sexual assault help line",
+    "type": "Statewide crisis and sexual assault support",
+    "phone": "775-221-7600",
+    "address": "Physical location is private (hotline only). Mailing address: P.O. Box 8016, Reno, NV 89507.",
+    "zip": "89507",
+    "hours": "Sexual assault help line hours not stated; crisis support 24/7 (per website)",
+    "cost": "Not stated: call to confirm",
+    "languages": [
+      "English",
+      "Spanish"
+    ],
+    "offers": [
+      "Hotline",
+      "Advocacy"
+    ],
+    "services_note": "Sexual assault help line; confidential advocacy for survivors of sexual violence; 24/7 crisis support. Hotline only.",
+    "requires_police_report": false,
+    "highlights": [
+      {
+        "text": "Hotline only; the physical location is private. Toll-free number: 1-833-803-1183. Business office: (775) 784-8085. Text VSU to 839863 (per website).",
+        "basis": "stated by the firm",
+        "date": "2026-12-09"
+      }
+    ],
+    "source": "https://cssnv.org/about/contact-us/",
+    "confirmed_how": "Phone number verified by project owner (12/9/2026). Address, office line, and services from the organization's website.",
+    "verified_by": "Project owner",
+    "last_verified": "2026-12-09",
+    "statewide": true
+  },
+  {
+    "name": "Nevada HealthRight, SANE services (Las Vegas)",
+    "type": "SANE exam provider",
+    "phone": "702-583-6183",
+    "address": "501 S. Rancho Dr., Suite G-49, Las Vegas, NV 89106",
+    "zip": "89106",
+    "hours": "Not stated: call to confirm",
+    "cost": "Not stated: call to confirm",
+    "languages": [
+      "English"
+    ],
+    "offers": [
+      "Medical exam"
+    ],
+    "services_note": "SANE exam (sexual assault nurse examiner).",
+    "requires_police_report": false,
+    "highlights": [
+      {
+        "text": "Website: nvhealthright.org. Named in a 2025 KNPR report as continuing SANE services previously provided at UMC.",
+        "basis": "stated by the firm",
+        "date": "2026-12-09"
+      }
+    ],
+    "source": "https://nvhealthright.org/",
+    "confirmed_how": "Phone number verified by project owner (12/9/2026). Address and website provided by project owner (12/9/2026). Hours and SANE details not confirmed.",
+    "verified_by": "Project owner",
+    "last_verified": "2026-12-09"
+  }
+]

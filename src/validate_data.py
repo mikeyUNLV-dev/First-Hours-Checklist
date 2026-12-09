@@ -21,6 +21,11 @@ REQUIRED_LISTS_NONEMPTY = ["languages", "offers"]
 REQUIRED_OTHER = ["requires_police_report", "highlights", "last_verified"]
 ATTORNEY_FIELDS = ["state_bar_standing", "state_bar_checked"]
 ALL_FIELDS = set(REQUIRED_STRINGS + REQUIRED_LISTS_NONEMPTY + REQUIRED_OTHER)
+# Optional. statewide: true means the entry is shown on every ZIP search (at the bottom), e.g. a state hotline.
+OPTIONAL_OTHER = ["statewide", "services_note"]
+# Fixed tags. Must match SERVICE_TAGS / LANGUAGE_TAGS in web/js/lookup.js.
+SERVICE_TAGS = ["Hotline", "Advocacy", "Shelter", "Counseling", "Legal help", "Compensation", "Medical exam", "Transportation"]
+LANGUAGE_TAGS = ["English", "Spanish", "Other on request", "Not stated: call to confirm"]
 
 PHONE_RE = re.compile(r"^\d{3}-\d{3}-\d{4}$")
 ZIP_RE = re.compile(r"^\d{5}$")
@@ -59,7 +64,17 @@ def validate_entry(entry, today):
 
     errors = []
     is_attorney = entry.get("type") == "attorney"
-    allowed = set(ALL_FIELDS)
+    allowed = set(ALL_FIELDS) | set(OPTIONAL_OTHER)
+    if "statewide" in entry and not isinstance(entry["statewide"], bool):
+        errors.append("statewide must be true or false")
+    if "services_note" in entry and (not isinstance(entry["services_note"], str) or not entry["services_note"].strip()):
+        errors.append("services_note must be a non-empty string")
+    for tag in entry.get("offers") if isinstance(entry.get("offers"), list) else []:
+        if tag not in SERVICE_TAGS:
+            errors.append(f"offers tag not in fixed list: {tag!r}")
+    for tag in entry.get("languages") if isinstance(entry.get("languages"), list) else []:
+        if tag not in LANGUAGE_TAGS:
+            errors.append(f"languages tag not in fixed list: {tag!r}")
     if is_attorney:
         allowed |= set(ATTORNEY_FIELDS)
 

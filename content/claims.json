@@ -121,6 +121,33 @@
     "note": "Either condition is enough. The 3-day report window can start later if a report could not reasonably have been made sooner."
   },
   {
+    "id": "DFSA-NOTE-001",
+    "claim": "If a drink or food may have been drugged, medical attention soon matters, even if the person is not sure what was used. No time window is stated on this page.",
+    "source_url": "",
+    "date_checked": "2026-12-08",
+    "reviewer": "Not yet reviewed",
+    "status": "Confirm",
+    "note": "Guidance, not a verified fact. Needs a hospital, SANE, or public-health source and expert review (FHC-29). Joy's feedback asked for a toxicology window; none is stated because TIMING-002 (120-hour window) is in conflict and has no verified source. Do not add a window until verified."
+  },
+  {
+    "id": "CARE-LATE-001",
+    "claim": "Showering, changing clothes, eating, or using the bathroom before seeking care does not mean it is too late to get medical care after a sexual assault. Ask the hospital what they can do. Drafted from the scenario 6 expected answer; no statute or hospital source yet.",
+    "source_url": "",
+    "date_checked": "2026-12-08",
+    "reviewer": "Not yet reviewed",
+    "status": "Confirm",
+    "note": "Added 2026-12-08 for the Step 2 wording. Needs a source (hospital or SANE program) and a reviewer before it is Verified."
+  },
+  {
+    "id": "COUNSEL-300-005",
+    "claim": "A person may receive medical care for injuries from a sexual assault without agreeing to a forensic medical exam. Drafted from the NRS 217.300 structure (initial care and forensic exam are separate); wording needs confirmation against the statute.",
+    "source_url": "https://www.leg.state.nv.us/nrs/nrs-217.html#NRS217Sec300",
+    "date_checked": "2026-12-08",
+    "reviewer": "Not yet reviewed",
+    "status": "Confirm",
+    "note": "Added 2026-12-08 for the Step 2 split. Needs a reviewer to confirm before it is Verified."
+  },
+  {
     "id": "COUNSEL-300-001",
     "claim": "The county pays for initial medical care for physical injuries from a sexual assault if the care is provided not later than 72 hours after the victim first arrives for treatment (NRS 217.300(1)).",
     "source_url": "https://www.leg.state.nv.us/nrs/nrs-217.html#NRS217Sec300",
@@ -612,10 +639,10 @@
     "claim": "Clark County (Las Vegas area) 24/7 child abuse and neglect hotline: 702-399-0081.",
     "source_url": "https://www.clarkcountynv.gov/residents/family_services/child-abuse",
     "source_url_2": "https://prd.icarol.com/resourceview.html?orgNum=89125&id=70081388&token=b80fef46-c078-40b8-93eb-bd5957603940#/",
-    "date_checked": "",
-    "reviewer": "Not yet reviewed (not called)",
-    "status": "Confirm",
-    "note": "CONFLICT: the DCFS directory lists 702-399-0081 as a 'Business Line' for Clark County, not as a 24/7 hotline. Call and confirm which it is before the page labels it 24/7."
+    "date_checked": "2026-12-09",
+    "reviewer": "Mikey Atwood (number verified by phone 2026-12-09)",
+    "status": "Verified",
+    "note": "Shown on the under-18 screen as 'Child abuse hotline: 702-399-0081'. Not labeled 24/7: the DCFS directory lists this number as a 'Business Line' for Clark County. Confirm the hours before the page says 24/7."
   },
   {
     "id": "CPS-WASH-001",
@@ -719,5 +746,32 @@
     "reviewer": "Mikey Atwood (confirmed the page exists; description taken from a Gemini list, not yet compared to page text)",
     "status": "Confirm",
     "note": "The compensation rules are in VOC-LAW-001 (statute). Compare the SAVA wording on the page before using it. The statute covers county-approved counseling under NRS 217.310 (COUNSEL-310-001), so tie SAVA to that."
+  },
+  {
+    "id": "DIGI-PRIV-001",
+    "claim": "Private or incognito browsing hides your activity from other people who use the same device. Your employer or school, your internet provider, and the websites you visit can still see it.",
+    "source_url": "https://support.google.com/chrome/answer/95464",
+    "date_checked": "",
+    "reviewer": "Not yet reviewed (drafted without opening the page; check the wording against the source)",
+    "status": "Confirm",
+    "note": "Draft for digital safety guidance (FHC-42 area, item 7). Browser-vendor source, not a legal rule."
+  },
+  {
+    "id": "DIGI-HIST-001",
+    "claim": "Clearing browsing history removes the record only from that device. It does not stop your employer, school, or internet provider from seeing your activity.",
+    "source_url": "https://support.google.com/chrome/answer/95589",
+    "date_checked": "",
+    "reviewer": "Not yet reviewed (drafted without opening the page; check the wording against the source)",
+    "status": "Confirm",
+    "note": "Draft for digital safety guidance (item 7). Pairs with the Quick Exit note, which says Quick exit does not clear history."
+  },
+  {
+    "id": "DIGI-SHARED-001",
+    "claim": "If someone else has access to your phone, computer, or online accounts, they may be able to see your messages, search history, or location sharing.",
+    "source_url": "https://www.techsafety.org/",
+    "date_checked": "",
+    "reviewer": "Not yet reviewed (drafted; check against the Safety Net source before verifying)",
+    "status": "Confirm",
+    "note": "Draft for digital safety guidance (item 7). Safer-device wording is still to be written and sourced."
   }
 ]

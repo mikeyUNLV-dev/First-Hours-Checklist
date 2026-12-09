@@ -17,3 +17,10 @@ Repository for First-Hours Checklist
 Step and minors-path sentences whose claims are `Confirm` show in red and are marked `pending: true`.
 `Do not use` claims are dropped. Turn review mode off (Verified-only, per CLAUDE.md section 3) before
 expert sign-off and public launch. Logic: `src/build_steps.py` (`PENDING`), red style: `.pending-claim` in `web/css/style.css`.
+
+## AI use
+Claude (Anthropic) was used to design, build and implement this website, including the page layout,
+JavaScript, CSS, tests, build and deploy scripts, and first drafts of the documentation and content.
+The live page contains no AI and makes no AI calls. AI output is treated as a draft: every factual claim
+must be checked against its source and logged before it goes on the page, and the author owns the final
+content and decisions.
