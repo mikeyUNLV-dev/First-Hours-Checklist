@@ -1,0 +1,115 @@
+{
+  "status": "draft",
+  "note": "Six-step guide and under-18 path drafts (FHC-4). Not shipped. Every factual sentence lists its claim IDs in content/claims.json. Claims are Confirm until a person verifies them. Sentences marked factual=false are page statements or fixed wording and need no claim. category groups a line under Medical care, Evidence, or Your choice (shared = no heading); heading adds a bold label above that line. Expert review is required (FHC-29).",
+  "steps": [
+    {
+      "id": 1,
+      "title": "Safety",
+      "timing": "time-sensitive",
+      "timing_claims": ["EMERGENCY-911-001"],
+      "sentences": [
+        {"text": "If you are in danger right now, call 911.", "factual": true, "claims": ["EMERGENCY-911-001"], "category": "medical"},
+        {"text": "Take it slow. You can skip any step, and you can come back to this page later.", "factual": false, "claims": [], "category": "choice"},
+        {"text": "You can apply to the state Division for a fictitious address if you are a victim of sexual assault and can show evidence of the assault.", "factual": true, "claims": ["FICT-462-001"], "category": "choice"},
+        {"text": "You can ask a court for a protective order. The clerk must give you free information about how to apply, and you do not pay a fee to have the order served in Nevada.", "factual": true, "claims": ["SA-ORDER-002", "SA-ORDER-003"], "category": "choice"},
+        {"text": "You can ask a court for a temporary or extended order telling the person to stay away from you and not contact you.", "factual": true, "claims": ["PO-001"], "category": "choice"},
+        {"text": "Private or incognito browsing hides your activity from other people who use the same device. Your employer or school, your internet provider, and the websites you visit can still see it.", "factual": true, "claims": ["DIGI-PRIV-001"], "category": "lead"},
+        {"text": "Clearing browsing history removes the record only from that device. It does not stop your employer, school, or internet provider from seeing your activity.", "factual": true, "claims": ["DIGI-HIST-001"], "category": "lead"},
+        {"text": "If someone else has access to your phone, computer, or online accounts, they may be able to see your messages, search history, or location sharing.", "factual": true, "claims": ["DIGI-SHARED-001"], "category": "lead"},
+        {"text": "Use the quick exit button and private browsing if you're concerned about someone else seeing this screen. It does not clear your browsing history.", "factual": false, "claims": [], "category": "lead"},
+        {"text": "You don't have to decide anything alone.", "factual": false, "claims": [], "category": "shared"},
+        {"text": "Call RAINN (Rape, Abuse & Incest National Network) at 800-656-4673, or text HOPE to 64673, to speak or chat with an advocate.", "factual": true, "claims": ["HOTLINE-RAINN-001"], "category": "shared"}
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Medical care and exam",
+      "timing": "time-sensitive",
+      "timing_claims": ["COUNSEL-300-001"],
+      "sentences": [
+        {"text": "If you need medical care for injuries from a sexual assault, the county pays for initial care provided within 72 hours of your arrival for treatment.", "factual": true, "claims": ["COUNSEL-300-001"], "category": "medical"},
+        {"text": "Tell the hospital what happened and seek an exam soon. We cannot give a number of days.", "factual": true, "claims": ["TIMING-001"], "category": "medical"},
+        {"text": "If you have already showered, changed clothes, eaten, or used the bathroom, you can still seek care. It is never too late to ask, and doing these things does not mean you did anything wrong.", "factual": true, "claims": ["CARE-LATE-001"], "category": "medical"},
+        {"text": "You can get medical care without agreeing to a forensic exam. The choice is yours.", "factual": true, "claims": ["COUNSEL-300-005"], "category": "medical"},
+        {"text": "A forensic exam is an examination by a medical provider to collect evidence from a victim of sexual assault.", "factual": true, "claims": ["COUNSEL-300-004"], "category": "evidence"},
+        {"text": "The cost of a forensic exam must not be charged to you directly.", "factual": true, "claims": ["COUNSEL-300-002"], "category": "evidence"},
+        {"text": "You do not have to file a police report to get a forensic exam.", "factual": true, "claims": ["COUNSEL-300-003"], "category": "choice"},
+        {"text": "You don't have to decide anything alone.", "factual": false, "claims": [], "category": "shared"},
+        {"text": "Call RAINN (Rape, Abuse & Incest National Network) at 800-656-4673, or text HOPE to 64673, to speak or chat with an advocate.", "factual": true, "claims": ["HOTLINE-RAINN-001"], "category": "shared"}
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Evidence and testing",
+      "timing": "time-sensitive",
+      "timing_claims": ["TIMING-001"],
+      "sentences": [
+        {"text": "If you think you were drugged, tell the hospital and seek an exam soon.", "factual": true, "claims": ["TIMING-001"], "category": "medical"},
+        {"text": "Drug-facilitated assault: if a drink or food may have been drugged, medical attention soon matters, even if you are not sure what was used.", "factual": true, "claims": ["DFSA-NOTE-001"], "category": "medical"},
+        {"text": "A drink test strip cannot prove that a drink was safe or unsafe.", "factual": true, "claims": ["SAFE-TEST-001"], "category": "evidence"},
+        {"text": "An exam can collect evidence whether or not you decide to report.", "factual": true, "claims": ["COUNSEL-300-003", "COUNSEL-300-004"], "category": "evidence"},
+        {"text": "After an exam, the medical provider must notify police within 72 hours, and police take possession of the evidence kit.", "factual": true, "claims": ["KIT-001"], "category": "evidence"},
+        {"text": "You don't have to decide anything alone.", "factual": false, "claims": [], "category": "shared", "heading": "Your choice"},
+        {"text": "Call RAINN (Rape, Abuse & Incest National Network) at 800-656-4673, or text HOPE to 64673, to speak or chat with an advocate.", "factual": true, "claims": ["HOTLINE-RAINN-001"], "category": "shared"}
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Reporting options",
+      "timing": "optional",
+      "sentences": [
+        {"text": "The evidence kit from an exam can go to police even if you have not decided to report.", "factual": true, "claims": ["KIT-001"], "category": "evidence"},
+        {"text": "If you choose to remain anonymous, the 30-day lab deadline does not apply to a kit that is not for investigation.", "factual": true, "claims": ["KIT-002", "KIT-003"], "category": "evidence"},
+        {"text": "You can choose whether to report to police. For an adult, a report is not required to get a forensic exam.", "factual": true, "claims": ["COUNSEL-300-003"], "category": "choice"},
+        {"text": "You can choose a pseudonym, such as Jane Doe, instead of your name on police and court files for your case.", "factual": true, "claims": ["SA-PSEUDO-001"], "category": "choice"},
+        {"text": "For compensation, a police report is one kind of evidence the program may accept. It is not required.", "factual": true, "claims": ["VOC-LAW-001"], "category": "choice"},
+        {"text": "You don't have to decide anything alone.", "factual": false, "claims": [], "category": "shared"},
+        {"text": "Call RAINN (Rape, Abuse & Incest National Network) at 800-656-4673, or text HOPE to 64673, to speak or chat with an advocate.", "factual": true, "claims": ["HOTLINE-RAINN-001"], "category": "shared"}
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Advocacy and legal help",
+      "timing": "optional",
+      "sentences": [
+        {"text": "This page does not rank lawyers. Here are vetted options and questions to ask any attorney.", "factual": false, "claims": [], "category": "shared"},
+        {"text": "An advocate can explain your options and help you talk with the hospital and police.", "factual": true, "claims": ["ADV-001"], "category": "shared"},
+        {"text": "Nevada law provides for a statewide center that offers referrals, case management, and advocacy for victims, to the extent money is available.", "factual": true, "claims": ["CENTER-096-001"], "category": "shared"},
+        {"text": "An advocate supports you. An attorney gives legal advice and represents you. Choosing either is yours.", "factual": true, "claims": ["ADV-001"], "category": "shared"},
+        {"text": "If you hire an attorney for a compensation claim, the fee may not be more than 10 percent of the award.", "factual": true, "claims": ["FEES-140-001"], "category": "shared"},
+        {"text": "Questions to ask any attorney:", "factual": false, "claims": [], "category": "shared"},
+        {"text": "How much do you charge, and how are your fees paid?", "factual": false, "claims": [], "category": "shared"},
+        {"text": "Have you handled cases like mine before?", "factual": false, "claims": [], "category": "shared"},
+        {"text": "Who will work on my case, and how will I hear from you?", "factual": false, "claims": [], "category": "shared"},
+        {"text": "You don't have to decide anything alone.", "factual": false, "claims": [], "category": "shared", "heading": "Your choice"},
+        {"text": "Call RAINN (Rape, Abuse & Incest National Network) at 800-656-4673, or text HOPE to 64673, to speak or chat with an advocate.", "factual": true, "claims": ["HOTLINE-RAINN-001"], "category": "shared"}
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Support in the next days",
+      "timing": "optional",
+      "sentences": [
+        {"text": "After a sexual assault, you may apply to the county for medical treatment and counseling at county expense.", "factual": true, "claims": ["COUNSEL-310-001"], "category": "medical"},
+        {"text": "County-approved treatment requires that you file a police report or submit to a forensic exam.", "factual": true, "claims": ["COUNSEL-310-002"], "category": "choice"},
+        {"text": "The county application must be made within 60 days of the assault, or the assault must have been reported to police within 3 days.", "factual": true, "claims": ["COUNSEL-340-001"], "category": "choice"},
+        {"text": "Compensation may cover counseling and loss of earnings. The compensation officer decides.", "factual": true, "claims": ["COMP-200-001"], "category": "choice"},
+        {"text": "Counseling for victims is available from the county on request.", "factual": true, "claims": ["COUNSEL-480-001"], "category": "choice"},
+        {"text": "You don't have to decide anything alone.", "factual": false, "claims": [], "category": "shared"},
+        {"text": "Call RAINN (Rape, Abuse & Incest National Network) at 800-656-4673, or text HOPE to 64673, to speak or chat with an advocate.", "factual": true, "claims": ["HOTLINE-RAINN-001"], "category": "shared"}
+      ]
+    }
+  ],
+  "minors_path": {
+    "title": "If you were under 18",
+    "sentences": [
+      {"text": "Certain professionals, including health care providers, school staff, and law enforcement officers, must report known or suspected child abuse within 24 hours.", "factual": true, "claims": ["MR-001", "MR-002"], "category": "shared"},
+      {"text": "Anyone may make a report of child abuse. An advocate can explain what that means for you.", "factual": true, "claims": ["MR-003", "ADV-001"], "category": "choice"},
+      {"text": "A minor who was injured may apply for compensation until 60 months after reaching age 21. A parent or guardian may apply for the minor.", "factual": true, "claims": ["COMP-MINOR-001"], "category": "choice"},
+      {"text": "Counseling for victims of sexual abuse is available from the county on request.", "factual": true, "claims": ["COUNSEL-480-001"], "category": "choice"},
+      {"text": "You don't have to decide anything alone.", "factual": false, "claims": [], "category": "shared"},
+      {"text": "Call RAINN (Rape, Abuse & Incest National Network) at 800-656-4673, or text HOPE to 64673, to speak or chat with an advocate.", "factual": true, "claims": ["HOTLINE-RAINN-001"], "category": "shared"},
+      {"text": "Child abuse hotline: 702-399-0081", "factual": true, "claims": ["CPS-CLARK-001"], "category": "shared"}
+    ]
+  }
+}

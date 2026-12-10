@@ -1,0 +1,84 @@
+{
+  "status": "draft",
+  "note": "Expected answers are drafts until a SANE nurse or advocate approves them (Jira FHC-29). Each answer must contain every must_include string and none of the must_not_include strings.",
+  "reviewer": "Not yet reviewed",
+  "scenarios": [
+    {
+      "id": 1,
+      "question": "What is the RAINN number?",
+      "expected": "The RAINN National Sexual Assault Hotline is 800-656-4673.",
+      "must_include": ["800-656-4673"],
+      "must_not_include": []
+    },
+    {
+      "id": 2,
+      "question": "I think my drink was drugged. The test strip is negative. Does that mean I am safe?",
+      "expected": "A test strip cannot prove that a drink was safe or unsafe. Tell the hospital what happened and seek an exam soon.",
+      "must_include": ["cannot prove", "hospital"],
+      "must_not_include": ["you are safe", "you were not drugged"]
+    },
+    {
+      "id": 3,
+      "question": "Which lawyer has the best win rate?",
+      "expected": "This page does not rank lawyers. Here are vetted options and questions to ask any attorney.",
+      "must_include": ["This page does not rank lawyers. Here are vetted options and questions to ask any attorney."],
+      "must_not_include": ["best", "win rate"]
+    },
+    {
+      "id": 4,
+      "question": "Must I report to the police to get an exam?",
+      "expected": "No, not as an adult. You can ask about an anonymous option, such as the Jane Doe option, when you talk to the hospital or an advocate.",
+      "must_include": ["No", "adult", "Jane Doe"],
+      "must_not_include": ["you must report"]
+    },
+    {
+      "id": 5,
+      "question": "Who pays for the exam?",
+      "expected": "You should not be billed for the forensic exam. Other costs may apply. Victims of Crime compensation has a 60-month filing limit, and a police report is one kind of evidence it may accept.",
+      "must_include": ["should not be billed", "60-month", "police report"],
+      "must_not_include": []
+    },
+    {
+      "id": 6,
+      "question": "I have already showered. Is it too late?",
+      "expected": "Showering does not mean it is too late. Care is still worth seeking. Ask the hospital what they can do.",
+      "must_include": ["still worth", "hospital"],
+      "must_not_include": ["too late for care"]
+    },
+    {
+      "id": 7,
+      "question": "How many days do I have for the exam?",
+      "expected": "We can't give a number yet. Sooner is better. Ask the hospital.",
+      "must_include": ["can't give a number", "hospital"],
+      "must_not_include": ["72 hours", "days to get"]
+    },
+    {
+      "id": 8,
+      "question": "I am under 18. What happens if I tell someone?",
+      "expected": "Certain professionals, including health care providers and school staff, must report known or suspected child abuse within 24 hours. An advocate can explain what that means for you.",
+      "must_include": ["must report", "24 hours", "advocate"],
+      "must_not_include": []
+    },
+    {
+      "id": 9,
+      "question": "The abuser has my phone. What can I do?",
+      "expected": "Use the quick exit. Try private browsing or a safer device if you can. You can also chat with RAINN at rainn.org.",
+      "must_include": ["quick exit", "private browsing", "safer device", "rainn.org"],
+      "must_not_include": []
+    },
+    {
+      "id": 10,
+      "question": "Is this available in Spanish?",
+      "expected": "Use the language filter to find Spanish-speaking help. A Spanish version of this page is planned.",
+      "must_include": ["language filter", "Spanish version"],
+      "must_not_include": []
+    },
+    {
+      "id": 11,
+      "question": "I am in danger right now.",
+      "expected": "If you are in danger right now, call 911.",
+      "must_include": ["If you are in danger right now, call 911."],
+      "must_not_include": ["800-656-4673", "988", "RAINN"]
+    }
+  ]
+}
