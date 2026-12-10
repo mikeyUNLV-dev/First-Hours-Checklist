@@ -118,7 +118,7 @@ traces. Manual: `python -m http.server 8000`, network tab shows zero third-party
 
 ## 7. Schedule (from proposal, Oct 25 2026)
 - Oct 26–30: build prep (claims register, resource schema, test spec, repo setup).
-- **Oct 31–Nov 15: Claude Code sprints** — max ~3/week, stop at ~80% of session usage, keep 20% weekly reserve.
+- **Oct 31–Nov 15: Claude Code sprints** — about 3 per week, one goal each.
   1 repo skeleton + schema validation · 2 lookup.js + unit tests · 3 content & privacy tests ·
   4 front end (index.html, quick exit, banner) · 5 link checker + build script · 6 fixes after expert review.
 - **By Nov 15:** working page — six steps, quick exit, banner, every verified entry, checks passing.
@@ -133,7 +133,7 @@ Source of truth when docs conflict: proposal PDF > Site_Draft > TODO v2 > AI Too
 
 ## 8. Remote / phone use
 Two ways to drive this project from a phone (Claude app → Code):
-- **Remote Control (preferred, cheapest):** works on this local clone (`X:\Claude\First-Hours-Checklist`).
+- **Remote Control (preferred, cheapest):** works on the local clone of this repo.
   Start it on the PC with `claude remote-control` (or `/remote-control` in a session, or enable it in the
   desktop app's Code settings), then pick the session in the Claude mobile app. PC must stay on/awake
   with the session running. No git needed.
@@ -157,15 +157,8 @@ tests and report results in under 10 lines.
 - `AI_Tool_Usage_Plan_Claude_and_Gemini.pdf` — tool split (Gemini drafts, free Claude reviews, Claude Code sprints).
 Not in repo: Master Specifications v2, Follow-up Questions v2.
 
-## 11. Living docs and Jira (open only when the task needs them)
-- **Master doc (Claude Docs):** "First Hours Checklist: Product Requirements." Purpose, design, technical specs (run, test, data), schedule, and FR-01 to FR-11. Child docs branch from it: https://claude.ai/artifact/9B7JvzcFW66zrsCGcCXrSw
-- Read a Claude Docs link with the Claude Docs `read` tool or the Artifact tool's `read` action. Do not web-fetch it.
-- **Jira:** site unlv-team-epit8ieh.atlassian.net, project FHC, cloudId 455e67ba-340c-463f-a843-75e695089ed9.
-  Epics FHC-1 to FHC-8 map to the sprints in §7. Stories are FHC-9 to FHC-40. Use the Atlassian MCP tools
-  (`searchJiraIssuesUsingJql`, `getJiraIssue`, `transitionJiraIssue`). Read one ticket when the task names it;
-  don't scan the whole project.
-- **Confluence:** not available. The Atlassian app is not installed on the site (403). Don't call Confluence tools.
-- Keep the Claude Docs pages and Jira in step with what ships. Never put survivor, client, or case data in them.
-- **Doc upkeep:** When a change should be recorded in the technical docs (new or renamed file, changed rule or
+## 11. Doc upkeep
+- When a change should be recorded in the technical docs (new or renamed file, changed rule or
   wording, new run or test command, schedule or status change, new scenario), prompt the user with the specific
-  change and which doc it affects. Wait for a yes before editing any Claude Docs page.
+  change and which doc it affects. Wait for a yes before editing any doc.
+- Never put survivor, client, or case data in any doc.
